@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taskpulse"
+version = "0.1.0"
+description = "A local-first task and time-tracking app with a CLI, REST API, SQLite persistence, and exports."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Manas Ghai" }
+]
+license = { text = "MIT" }
+keywords = ["productivity", "sqlite", "cli", "rest-api", "time-tracking", "python"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Utilities"
+]
+dependencies = []
+
+[project.scripts]
+taskpulse = "taskpulse.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
